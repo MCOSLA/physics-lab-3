@@ -1,0 +1,12 @@
+Wall;Discrete;PASS
+Wall;CCD;PASS
+Wall;MultiRate;PASS
+MultipleBounces;Discrete;PASS
+MultipleBounces;CCD;PASS
+MultipleBounces;MultiRate;PASS
+Stack;Discrete;PASS
+Stack;CCD;PASS
+Stack;MultiRate;PASS
+System;Discrete;PASS
+System;CCD;PASS
+System;MultiRate;PASS

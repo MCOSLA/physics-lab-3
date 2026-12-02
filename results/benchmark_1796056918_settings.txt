@@ -1,0 +1,1 @@
+Config(physics_hz=60.0, fast_hz=240.0, gravity=980.0, restitution=1.0, solver_iterations=12, ccd_iterations=48, max_ccd_events=64, penetration_slop=0.01, position_correction=0.8, restitution_threshold=60.0)
